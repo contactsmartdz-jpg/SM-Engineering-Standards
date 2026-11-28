@@ -31,6 +31,15 @@ Classify the **change**, not the whole project. Escalate mixed changes to the hi
 - **DEV-07 (SHOULD):** After two unproductive attempts to resolve the same blocker, report the concrete error and next decision rather than repeating approvals or speculative rewrites.
 - **DEV-08 (MUST):** A high-risk operation requires the locally authorized independent review and approval; an implementing agent cannot approve itself.
 
+## Outcome-first execution — owner decision 2026-11-28
+This decision applies when adopted by a project; it does not approve unrelated draft provisions or expand delegation.
+
+- **Outcome First:** define the requested deliverable and observable acceptance criteria in the existing work item. Choose the shortest safe, correct path. Expand scope only for a necessary dependency or binding safeguard.
+- **Autonomy First:** resolve necessary blockers within existing authorization; continue independent safe work and escalate only unresolved material blockers. Never self-expand permissions.
+- **Simplicity First:** read only relevant references, reuse existing tools and records, avoid extra layers or reviews. Briefly record material non-blocking improvements in the existing work item and defer them.
+- **Risk-Based Quality:** scale planning, evidence, and reviews to the applicable risk track without bypassing mandatory local checks, security, isolation, data integrity or authorization.
+- **Stop rule:** once the requested stage's acceptance criteria and required checks are met, deliver the result and evidence, then stop. Do not begin optional cleanup or an unrequested release stage; disclose genuine blockers and unrun required checks.
+
 No numeric coverage target, document count, review count, or universal time budget is imposed by this standard.
 
 ## Measures

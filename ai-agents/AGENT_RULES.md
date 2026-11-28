@@ -22,6 +22,8 @@ These rules apply to coding agents regardless of provider or model. **Deliver us
 - **AG-17 (SHOULD):** Defer unrelated refactoring, generalized architectures, and non-blocking optimization until real functional feedback or release needs justify them.
 - **AG-18 (SHOULD):** After two failed approaches to the same blocker, present actual evidence and the smallest decision needed; avoid circular review/repair loops.
 
+- **AG-21 (MUST):** Follow the outcome-first execution and stop rule in [Development Policy](../governance/DEVELOPMENT_POLICY.md). Do not chase incidental work or continue after the requested stage's criteria and required checks are met.
+
 ## Before reporting completion
 - **AG-11 (MUST):** Report the working behavior, change/revision, tests actually run and their outcomes, unrun checks, remaining risk, and whether the state is **functionally validated** or **production ready**.
 - **AG-12 (MUST):** Do not claim a check, deployment, merge, external action, or acceptance without reliable evidence.
