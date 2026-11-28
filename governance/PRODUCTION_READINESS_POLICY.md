@@ -5,7 +5,7 @@
 ## Two separate decisions
 **Functional acceptance** confirms that a tested feature addresses the user's intended outcome; it is **not** release authorization.
 
-**Production readiness** confirms that the exact release revision satisfies applicable safety, quality, operational, and governance gates. The authorized release owner decides whether and when to deploy. A code merge is not automatically a production release.
+**Production readiness** confirms that the exact release revision satisfies applicable safety, quality, operational, and governance gates. The authorized release owner decides whether and when to deploy, either through a documented standing delegation for routine bounded releases or through a release-specific approval when required. A standing delegation is checked against the exact revision, environment and applicable gates before deployment; it does not replace independent review or mandatory sensitive-action approval. A code merge is not automatically a production release.
 
 ## Release checklist — only where applicable
 - [ ] The accepted behavior and relevant regressions are verified against the release revision; failed, skipped, or unrun checks are honestly reported.
